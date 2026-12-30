@@ -1,0 +1,14 @@
+{
+  "running_on": "kaggle",
+  "n_stores": 54,
+  "n_families": 33,
+  "n_series": 1782,
+  "first_date": "2013-01-01",
+  "last_date": "2017-08-15",
+  "calendar_days": 1688,
+  "rows_in_train_csv": 3000888,
+  "rows_in_full_grid": 3008016,
+  "rows_missing_filled_with_zero": 7128,
+  "rows_after_dropping_pre_opening": 2450500,
+  "overall_zero_share": 0.15863782901448684
+}

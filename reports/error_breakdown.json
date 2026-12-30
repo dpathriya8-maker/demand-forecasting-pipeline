@@ -1,0 +1,16 @@
+{
+  "fold_scored": "2017-07-30",
+  "overall_rmsle_this_fold": 0.415,
+  "worst_family": "SCHOOL AND OFFICE SUPPLIES",
+  "worst_family_rmsle": 0.8007,
+  "best_family": "DAIRY",
+  "best_family_rmsle": 0.1539,
+  "worst_store": 25,
+  "worst_store_rmsle": 0.6441,
+  "rmsle_vs_zero_share_correlation": 0.084,
+  "holiday_vs_normal": {
+    "normal day": 0.4144,
+    "national holiday": 0.4245
+  },
+  "worst_day": "2017-08-12"
+}

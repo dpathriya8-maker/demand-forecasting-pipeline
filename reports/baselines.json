@@ -1,0 +1,13 @@
+{
+  "origin_date": "2017-07-30",
+  "holdout_start": "2017-07-31",
+  "holdout_end": "2017-08-15",
+  "horizon_days": 16,
+  "season_length": 7,
+  "n_series_all": 1729,
+  "rmsle_seasonal_naive_all_series": 0.6264,
+  "ets_sample_size": 150,
+  "ets_fallbacks": 0,
+  "rmsle_seasonal_naive_on_sample": 0.5416,
+  "rmsle_ets_on_sample": 0.4759
+}
