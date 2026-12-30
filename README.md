@@ -10,6 +10,10 @@ Forecasts daily sales 16 days ahead for 1,782 store and product-family pairs, so
 
 ![Daily bread and bakery sales for one store, showing a weekly pattern](figures/example_series.png)
 
+## The project on one page
+
+<a href="docs/poster.png"><img src="docs/poster.png" width="480" alt="Poster: the problem, what I built and the result. Forecast error 0.403 against 0.626 for repeating last week"></a>
+
 ## The problem
 
 Order too much food and it spoils. Order too little and the shelf is empty. A buyer needs a forecast for the next two weeks, for every store and every product family, made today.
