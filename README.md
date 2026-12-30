@@ -1,3 +1,5 @@
+![Forecast error for 33 product families, from dairy to school supplies](docs/cover.png)
+
 # Demand Forecasting Pipeline
 
 Forecasts daily sales 16 days ahead for 1,782 store and product-family pairs, so a store can order the right stock.
